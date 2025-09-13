@@ -1,0 +1,10 @@
+streamlit
+transformers
+ibm-watson
+ibm-watsonx-ai
+torch
+datasets
+google-generativeai
+requests
+openai
+python-dotenv
